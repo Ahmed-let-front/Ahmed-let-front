@@ -11,7 +11,7 @@
 
 ## 🧠 About Me
 
-Junior frontend engineer working in React and TypeScript. I build interfaces that stay correct when the data doesn't: every API response is validated before it reaches state, stale requests are cancelled, and the UI works with a keyboard and a screen reader, not just a mouse.
+Junior frontend Developer working in React and TypeScript. I build interfaces that stay correct when the data doesn't: every API response is validated before it reaches state, stale requests are cancelled, and the UI works with a keyboard and a screen reader, not just a mouse.
 
 TypeScript disappears at build time, so it can't protect you from an API that sends a different shape than it promised. That's why I validate at the boundary: Zod parses the response, and nothing reaches state until it matches.
 
