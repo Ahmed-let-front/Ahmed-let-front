@@ -11,7 +11,7 @@
 
 ## 🧠 About Me
 
-Frontend engineer working in React and TypeScript. I build interfaces that stay correct when the data doesn't: every API response is validated before it reaches state, stale requests are cancelled with `AbortController`, and the UI works with a keyboard and a screen reader, not just a mouse.
+Frontend engineer working in React and TypeScript. I build interfaces that stay correct when the data doesn't: every API response is validated before it reaches state, stale requests are cancelled, and the UI works with a keyboard and a screen reader, not just a mouse.
 
 TypeScript disappears at build time, so it can't protect you from an API that sends a different shape than it promised. That's why I validate at the boundary: Zod parses the response, and nothing reaches state until it matches.
 
@@ -60,4 +60,14 @@ I keep projects separated by concern: config, types, pure helpers, hooks, compon
 
 ## 📫 Let's Connect
 
-<p
+<p align="center">
+  <a href="mailto:constclear@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact Badge" />
+  </a>
+  <a href="https://www.linkedin.com/in/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile Badge" />
+  </a>
+  <a href="https://wa.me/201050119571" target="_blank">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp Chat Badge" />
+  </a>
+</p>
