@@ -9,12 +9,19 @@
 
 ---
 
-## 🚀 What I Bring to the Table
+## 🧠 About Me
 
-- **Proven Track Record:** Built 40+ real-world projects, focusing on scalable architecture, clean code, and interactive user experiences.
-- **Technical Expertise:** Core strength in HTML5, CSS3, Sass, Tailwind CSS (v4.1), JavaScript (ES6+), and Vite.
-- **Obsessed with Performance:** Aiming for perfect 400/400 Lighthouse scores across my projects, focusing strictly on Accessibility (a11y), SEO, Best Practices, and Web Vitals.
-- **Tools & Workflow:** Proficient in Git, GitHub, Command Line, and Markdown documentation workflows.
+Frontend engineer working in React and TypeScript. I build interfaces that stay correct when the data doesn't: every API response is validated before it reaches state, stale requests are cancelled with `AbortController`, and the UI works with a keyboard and a screen reader, not just a mouse.
+
+TypeScript disappears at build time, so it can't protect you from an API that sends a different shape than it promised. That's why I validate at the boundary: Zod parses the response, and nothing reaches state until it matches.
+
+I go under the hood on purpose. I keep a JavaScript internals repo where I write out how the language actually works, from the call stack and the event loop to prototypes and coercion, because I'd rather know why something behaves the way it does than memorise the fix. That habit is where the details in my projects come from.
+
+On accessibility I use semantic elements and a real heading order instead of divs, `aria-live` for anything that changes, `aria-pressed` for toggles, and `sr-only` text wherever the design hides meaning. I check a screen with the keyboard before I call it done. If it can't be used without a mouse, it isn't finished.
+
+I keep projects separated by concern: config, types, pure helpers, hooks, components, each one doing a single job. I write Conventional Commits so the history explains itself, and I'd rather have my code reviewed than defended, because that's how I've learned most of what I know.
+
+40+ frontend projects on GitHub, from Frontend Mentor challenges to React and TypeScript apps, plus an MVC app in plain JavaScript before I moved to components. My main app scores 100/100/100/100 in Lighthouse on desktop. I don't have professional experience yet, and I'm looking for a junior frontend role or freelance work where I can keep doing this with a team.
 
 ---
 
@@ -26,7 +33,9 @@
   <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass Badge" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS Badge" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript Badge" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript Badge" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Badge" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod Badge" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite Badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Badge" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Badge" />
@@ -51,8 +60,4 @@
 
 ## 📫 Let's Connect
 
-<p align="center">
-  <a href="mailto:ahmedyasserlet@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Contact Badge" />
-  </a>
-  <a href="
+<p
